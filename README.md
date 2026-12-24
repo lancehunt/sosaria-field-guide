@@ -1,5 +1,8 @@
 # Sosaria Field Guide
 
+> [!WARNING]
+> **SPOILER ALERT!** Everything is in here - full maps, every dungeon floor, the password and how to beat the game. If you've never played Ultima III, go get lost in it first. That was the best part.
+
 Maps and cheat sheets for **Ultima III: Exodus** on the Commodore 64.
 
 This is a love project from my misspent youth.
