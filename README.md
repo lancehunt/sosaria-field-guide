@@ -29,6 +29,12 @@ All 7 dungeons, 8 floors each, stacked so the ladders line up. The green line is
 
 [![Seven dungeons drawn as stacked isometric floors joined by ladders](images/dungeon-ladders.png)](images/dungeon-ladders.png)
 
+## Death Gulch gold run
+
+One key gets you 39 chests, about 1,800 gold, with every step counted. Bring the Mark of Force for the last 14.
+
+[![Map of southern Death Gulch with an eight-step route from the west entrance to the chests beside the armoury](images/death-gulch-gold-run.png)](images/death-gulch-gold-run.png)
+
 Click any image for the full-size version.
 
 ## Easiest place to get each mark
@@ -46,7 +52,7 @@ In the Mines, the ladder you start on goes straight down to level 8.
 
 ## What's in here
 
-- [`images/`](images) - the three sheets as PNGs, ready to print or put on a second monitor
+- [`images/`](images) - the four sheets as PNGs, ready to print or put on a second monitor
 - [`sheets/`](sheets) - the same sheets as web pages, with the map art in `sheets/assets/`
 
 ## Accuracy
